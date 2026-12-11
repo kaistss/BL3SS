@@ -1,0 +1,20 @@
+{
+  "base": "bl3ss-1src.json",
+  "dataset": {
+    "max_active_sources": 3,
+    "onoff_thresh": 0.3,
+    "ku100_aug": true,
+    "ku100_prob": 0.125,
+    "ku100_sofa": "/path/to/hrtf/KU100_HRIR_L2702.sofa",
+    "num_workers": 4
+  },
+  "network": {
+    "n_sources": 3,
+    "deterministic_attn": true
+  },
+  "training": {
+    "nickname": "BL3SS-3src",
+    "epoch": 120,
+    "early_stopping_patience": 20
+  }
+}

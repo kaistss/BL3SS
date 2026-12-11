@@ -1,0 +1,7 @@
+{
+  "base": "../bl3ss-1src.json",
+  "network": {
+    "mono_encoder": {"mamba_axis": "time"}
+  },
+  "training": {"nickname": "BL3SS-1src-t-mamba"}
+}

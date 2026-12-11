@@ -1,0 +1,8 @@
+{
+  "base": "../bl3ss-1src.json",
+  "network": {
+    "interaural_fusion": "subtraction",
+    "interaural_encoder": {"n_layers": 2}
+  },
+  "training": {"nickname": "BL3SS-1src-subtraction"}
+}

@@ -1,0 +1,8 @@
+{
+  "base": "../bl3ss-1src.json",
+  "network": {
+    "lr_stack": true,
+    "interaural_encoder": {"n_layers": 3}
+  },
+  "training": {"nickname": "BL3SS-1src-lr-stack"}
+}

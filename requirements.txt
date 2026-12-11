@@ -1,0 +1,18 @@
+# Tested with Python 3.10, CUDA 13.0. Install PyTorch for your CUDA first, e.g.
+#   pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu130
+# then the Mamba CUDA kernels (built from source) and the rest:
+#   pip install causal-conv1d==1.5.4 mamba-ssm==2.2.6.post3 --no-build-isolation
+#   pip install -r requirements.txt
+torch==2.9.1
+triton==3.5.1
+causal-conv1d==1.5.4
+mamba-ssm==2.2.6.post3
+einops==0.8.1
+numpy==2.2.6
+scipy==1.15.3
+soundfile==0.13.1
+h5py==3.15.1
+
+# hoa2bin/ (Treble10 HOA -> binaural BRIR rendering) only
+pyarrow>=15.0
+tqdm==4.67.1

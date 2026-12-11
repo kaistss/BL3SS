@@ -1,0 +1,7 @@
+{
+  "base": "../bl3ss-1src.json",
+  "network": {
+    "spectrogram_input": "logmag"
+  },
+  "training": {"nickname": "BL3SS-1src-logmag"}
+}
