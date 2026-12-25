@@ -55,6 +55,24 @@ python train.py --config configs/bl3ss-3src.json               # 1-3 sources (Ta
 python train.py --config configs/bl3ss-3src.json --only_eval --ckpt path/to/checkpoint.pkl
 ```
 
+## Pretrained checkpoints
+
+`checkpoints/` holds the trained BL3SS weights: the EMA weights (decay 0.9998) of the epoch with the
+lowest validation loss, saved as `{'state_dict': ...}` only.
+
+| file | config | model |
+| --- | --- | --- |
+| `checkpoints/BL3SS-1src.pkl` | `configs/bl3ss-1src.json` | single source (Table 1) |
+| `checkpoints/BL3SS-3src.pkl` | `configs/bl3ss-3src.json` | 1-3 sources (Table 2) |
+
+```bash
+python train.py --config configs/bl3ss-1src.json --only_eval --ckpt checkpoints/BL3SS-1src.pkl
+python train.py --config configs/bl3ss-3src.json --only_eval --ckpt checkpoints/BL3SS-3src.pkl
+```
+
+In your own code: `BL3SS(conf).load_state_dict(torch.load(path, weights_only=True)['state_dict'])`,
+with `conf = load_config(...)` from `train.py`.
+
 ## Metrics
 
 `evaluate.py` computes the metrics of Tables 1 and 2 of the paper; its module docstring gives the
